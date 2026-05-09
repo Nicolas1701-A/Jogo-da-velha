@@ -1,0 +1,36 @@
+body {
+    font-family: Arial;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.tabuleiro {
+    display: grid;
+
+    grid-template-columns: repeat(3, 100px);
+
+    gap: 5px;
+}
+
+.casa:hover {
+    background-color: gray;
+}
+
+.casa {
+    transition: 0.2s;
+
+    width: 100px;
+    height: 100px;
+
+    background-color: lightgray;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    font-size: 40px;
+
+    cursor: pointer;
+    
+}
